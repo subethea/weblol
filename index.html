@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Sector 42</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <div id="stars"></div>
+    <div id="stars2"></div>
+    <div class="shoot"></div>
+    <div class="shoot b"></div>
+    <div id="wrap">
+      <div id="sprites" aria-hidden="true"></div>
+      <header>
+        <h1>Sector 42</h1>
+        <p> Woah, someone arrived. Hello, hitchhiker!</p>
+      </header>
+      <div class="mq">
+        <span
+          >*** INCOMING TRANSMISSION *** WELCOME ABOARD, HITCHHIKER *** DON'T
+          PANIC *** ALL SYSTEMS NOMINAL *** NEAREST VOGON CONSTRUCTION FLEET: 3
+          PARSECS *** </span
+        >
+      </div>
+      <div id="cols">
+        <aside>
+          <div class="win">
+            <h3>Flight Deck <i>_</i></h3>
+            <div>
+              <nav id="nav">
+                <a href="index.html">Launch Pad</a
+                ><a href="about.html">Crew Log</a
+                ><a href="projects.html">Missions</a
+                ><a href="shrine.html">The Shrine</a
+                ><a href="screens.html">Screens</a
+                ><a href="draw.html">Star Chart</a><a href="chat.html">Comms</a
+                ><a href="links.html">Beacons</a>
+              </nav>
+            </div>
+          </div>
+          <div class="win">
+            <h3>Visitors <i>_</i></h3>
+            <div class="ctr">
+              total visits<br /><span class="dig" id="hits">-------</span
+              ><br />unique hitchhikers:
+              <b id="uniq" style="color: var(--yellow)">-</b>
+            </div>
+          </div>
+          <div class="win">
+            <h3>Orrery <i>_</i></h3>
+            <div>
+              <div class="orr" aria-hidden="true">
+                <b class="sun"></b
+                ><span class="rg" style="--r: 22px; --d: 5s"
+                  ><i style="background: #c9b99a"></i></span
+                ><span class="rg" style="--r: 38px; --d: 9s"
+                  ><i style="background: #ff5a2a"></i></span
+                ><span class="rg" style="--r: 54px; --d: 15s"
+                  ><i style="background: #3aa0ff"></i></span
+                ><span class="rg" style="--r: 70px; --d: 24s"
+                  ><i style="background: #e8c36a"></i
+                ></span>
+              </div>
+            </div>
+          </div>
+        </aside>
+        <main>
+          <section id="pg-home">
+            <div class="win">
+              <h3>welcome.txt <i>x</i></h3>
+              <div>
+                <h2>Welcome, Hitchhiker!</h2>
+                <p>
+                  You have traversed your way into Sector 42, the domicle of a hoopy frood named
+                  <b style="color: var(--yellow)">Graham</b>. This is an odd name, given the fact that this frood is ginger. He look's like a <b style="color: var(--yellow)">graham cracker</b>, was it meant for this abysmal irony?
+                </p>
+              </div>
+            </div>
+            <div class="win">
+              <h3> THE FISH. <i>x</i></h3>
+              <div>
+                <div class="gt"><b>BABEL FISH</b><span>tap a part</span></div>
+                <svg
+                  viewBox="0 0 560 270"
+                  role="group"
+                  aria-label="Babel fish diagram"
+                >
+                  <path
+                    d="M20 110 L65 140 L105 72 L130 52 L330 52 L360 82 L392 106 L430 72 L525 22 L525 238 L430 198 L392 166 L360 190 L330 206 L130 206 L105 190 L65 125 L20 150 Z"
+                    fill="none"
+                    stroke="#ffe11a"
+                    stroke-width="5"
+                    stroke-linejoin="round"
+                  />
+                  <circle
+                    cx="158"
+                    cy="122"
+                    r="30"
+                    fill="none"
+                    stroke="#ffe11a"
+                    stroke-width="5"
+                  />
+                  <circle
+                    cx="158"
+                    cy="122"
+                    r="13"
+                    fill="none"
+                    stroke="#ffe11a"
+                    stroke-width="4"
+                  />
+                  <path
+                    d="M365 118 L440 130"
+                    stroke="#ff2b2b"
+                    stroke-width="3"
+                  />
+                  <g class="p" tabindex="0" role="button" aria-label="Brain">
+                    <path class="l" d="M190 28 L217 72" />
+                    <rect
+                      class="o"
+                      x="205"
+                      y="70"
+                      width="30"
+                      height="50"
+                      fill="#b48cff"
+                    />
+                    <text x="170" y="20">BRAIN</text>
+                  </g>
+                  <g
+                    class="p"
+                    tabindex="0"
+                    role="button"
+                    aria-label="Gas bladder"
+                  >
+                    <path class="l" d="M300 28 L300 98" />
+                    <rect
+                      class="o"
+                      x="240"
+                      y="96"
+                      width="125"
+                      height="44"
+                      fill="#2f9bff"
+                    />
+                    <polygon
+                      class="o"
+                      points="80,148 205,142 240,142 240,190 140,188"
+                      fill="#2f9bff"
+                    />
+                    <text x="262" y="20">GAS BLADDER</text>
+                  </g>
+                  <g
+                    class="p"
+                    tabindex="0"
+                    role="button"
+                    aria-label="Energy filter"
+                  >
+                    <path class="l" d="M440 28 L452 100" />
+                    <g stroke="#ff2b2b" stroke-width="3">
+                      <path d="M440 130 L515 40" />
+                      <path d="M440 130 L518 75" />
+                      <path d="M440 130 L520 110" />
+                      <path d="M440 130 L520 140" />
+                      <path d="M440 130 L518 175" />
+                      <path d="M440 130 L515 220" />
+                    </g>
+                    <text x="400" y="20">ENERGY FILTER</text>
+                  </g>
+                  <g class="p" tabindex="0" role="button" aria-label="Liver">
+                    <path class="l" d="M210 236 L230 190" />
+                    <rect
+                      class="o"
+                      x="215"
+                      y="150"
+                      width="34"
+                      height="40"
+                      fill="#b48cff"
+                    />
+                    <text x="180" y="254">LIVER</text>
+                  </g>
+                  <g
+                    class="p"
+                    tabindex="0"
+                    role="button"
+                    aria-label="Digestion"
+                  >
+                    <path class="l" d="M312 236 L335 198" />
+                    <rect
+                      class="o"
+                      x="290"
+                      y="146"
+                      width="92"
+                      height="52"
+                      fill="#ff2b2b"
+                    />
+                    <text x="282" y="254">DIGESTION</text>
+                  </g>
+                  <g class="p" tabindex="0" role="button" aria-label="Eye">
+                    <path class="l" d="M80 236 L145 140" />
+                    <circle
+                      class="o"
+                      cx="158"
+                      cy="122"
+                      r="44"
+                      fill="transparent"
+                    />
+                    <circle cx="96" cy="128" r="6" fill="#ff2b2b" />
+                    <text x="60" y="254">EYE</text>
+                  </g>
+                </svg>
+                <div id="cap" aria-live="polite"></div>
+              </div>
+            </div>
+            <div class="panic">
+              DON'T PANIC<small>in large friendly letters</small>
+            </div>       
+    </div>
+    <script src="assets/script.js"></script>
+  </body>
+</html>
