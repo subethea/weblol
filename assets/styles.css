@@ -240,6 +240,10 @@ hr {
   border-collapse: collapse;
   font-size: 14px;
 }
+.about-table {
+  table-layout: fixed;
+  font-size: 13px;
+}
 .tbl td {
   border: 1px solid #335;
   padding: 4px 8px;
@@ -247,6 +251,16 @@ hr {
 .tbl td:first-child {
   color: var(--yellow);
   width: 40%;
+}
+.about-table td {
+  padding: 4px 7px;
+  vertical-align: top;
+}
+.about-table td:first-child {
+  width: 28%;
+  min-width: 100px;
+  white-space: nowrap;
+  font-weight: bold;
 }
 .cons {
   background: repeating-linear-gradient(
@@ -329,6 +343,69 @@ ul.st {
 ul.st li::marker {
   content: "* ";
   color: var(--yellow);
+}
+.about-interests {
+  margin: 0;
+  padding-left: 16px;
+  font-size: 12px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.about-interests li {
+  margin: 0 0 2px;
+}
+.about-summary {
+  margin: 6px 0 0;
+  font-size: 12px;
+  line-height: 1.35;
+}
+.about-links h2 {
+  margin-bottom: 4px;
+}
+.about-links ul {
+  margin: 0 0 8px;
+}
+#pg-about > .win > div {
+  padding: 8px;
+}
+#pg-about h2 {
+  margin-bottom: 6px;
+}
+#pg-about hr {
+  margin: 10px 0;
+}
+.about-quote {
+  margin: 0 0 8px;
+  color: var(--dim);
+  font-style: italic;
+}
+.likes-content {
+  font-size: 13px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.likes-content h4 {
+  margin: 8px 0 3px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid #335;
+  color: var(--yellow);
+  font:
+    bold 13px Arial,
+    sans-serif;
+  text-transform: uppercase;
+}
+.likes-content h4:first-child {
+  margin-top: 0;
+}
+.likes-content p {
+  margin: 0 0 8px;
+}
+.likes-content ul {
+  margin: 0;
+  padding-left: 18px;
+}
+.likes-content li {
+  margin-bottom: 2px;
 }
 input,
 textarea {
